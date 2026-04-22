@@ -35,6 +35,9 @@ A complete Machine Learning project that recommends similar movies based on cont
 1. Connect your GitHub repository to Render.
 2. Choose **Web Service**.
 3. Use the following settings:
-   - **Environment**: `Python`
-   - **Build Command**: `pip install -r requirements.txt && python processor.py`
+   - **Runtime**: `Python 3`
+   - **Build Command**: `pip install -r requirements.txt`
    - **Start Command**: `gunicorn app:app`
+   
+> [!TIP]
+> The application will automatically run `processor.py` on the first startup if the model files are missing. Alternatively, you can use `pip install -r requirements.txt && python processor.py` as your Build Command.

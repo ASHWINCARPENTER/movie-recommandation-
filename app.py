@@ -7,6 +7,14 @@ import os
 
 app = Flask(__name__)
 
+import os
+import subprocess
+
+# Ensure models exist, if not run processor
+if not os.path.exists('models/movies.pkl') or not os.path.exists('models/similarity.pkl'):
+    print("Models not found. Running processor.py...")
+    subprocess.run(["python", "processor.py"], check=True)
+
 # Load models
 movies = pickle.load(open('models/movies.pkl', 'rb'))
 similarity = pickle.load(open('models/similarity.pkl', 'rb'))
