@@ -1,0 +1,11 @@
+Flask==3.0.0
+flask-cors
+pandas
+numpy
+scikit-learn
+nltk
+requests
+fuzzywuzzy
+python-Levenshtein
+gunicorn
+pickle5;python_version<"3.8"
